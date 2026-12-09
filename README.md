@@ -31,6 +31,7 @@
 <p align="center">
   <a href="https://ballet.dev">ballet.dev</a> ·
   <a href="https://ballet.dev/docs">Docs</a> ·
+  <a href="./ballet/TOOLS.md">MCP tools</a> ·
   <a href="https://app.ballet.dev">App</a> ·
   <a href="https://claude.com/marketplace">Claude Connectors Directory</a> ·
   <a href="./CONTRIBUTING.md">Contributing</a> ·
@@ -42,7 +43,8 @@ debug runs, from natural language. This repo is the plugin marketplace for `ball
 source, three coding-agent targets, sharing one set of skills and one MCP server.
 
 Remote MCP: `https://api.ballet.dev/mcp` (Streamable HTTP). Sign in with OAuth on the first tool
-call. No API keys to paste.
+call. No API keys to paste. See [`ballet/TOOLS.md`](./ballet/TOOLS.md) for every tool, grouped by
+read, write and sensitive write, and the OAuth scopes.
 
 ## Quick start
 

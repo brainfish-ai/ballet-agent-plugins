@@ -5,6 +5,7 @@ Build and run [Ballet](https://ballet.dev) playbooks, agents and data tables fro
 ## What's included
 
 - **MCP server** `ballet`: remote Streamable HTTP server at `https://api.ballet.dev/mcp`.
+- **Tools reference**: [TOOLS.md](./TOOLS.md) lists every MCP tool, grouped by read, write and sensitive write, with the OAuth scopes (`mcp:read` for read-only, `mcp:tools` for full access).
 - **Skills**: `ballet` (start here), `playbooks`, `agents`, `data-tables`, `integrations-and-tools`, `triggers`, `debug-runs`.
 
 ## Install

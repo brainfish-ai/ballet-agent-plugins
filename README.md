@@ -109,6 +109,11 @@ llms-install.md                   Install steps for AI coding agents
 Point the client at a local server by editing `ballet/.mcp.json` and `ballet/mcp.json` to
 `http://localhost:4111/mcp`.
 
+## Legal
+
+- Terms of service: https://ballet.dev/terms/
+- Privacy policy: https://www.brainfishai.com/privacy-policy
+
 ## License
 
 MIT

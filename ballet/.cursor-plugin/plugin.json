@@ -1,8 +1,14 @@
 {
   "name": "ballet",
+  "displayName": "Ballet",
   "version": "0.1.0",
   "description": "Build and run Ballet playbooks, agents and data tables from Cursor",
-  "author": { "name": "Ballet" },
+  "author": { "name": "Brainfish", "email": "hello@brainfi.sh" },
+  "homepage": "https://ballet.dev",
+  "repository": "https://github.com/brainfish-ai/ballet-agent-plugins",
+  "license": "MIT",
+  "keywords": ["ballet", "brainfish", "workflow-automation", "playbooks", "ops", "mcp"],
+  "logo": "assets/logo.svg",
   "skills": ["./skills"],
   "mcpServers": "./mcp.json"
 }
